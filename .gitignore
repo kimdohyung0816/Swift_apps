@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+__MACOSX/
+
+# Xcode
+DerivedData/
+*.xcuserdata/
+*.xcuserstate
+*.xcbkptlist
+
+# SwiftPM
+.build/
+
+# CocoaPods / Carthage (사용 안 해도 안전)
+Pods/
+Carthage/
+
+# Logs
+*.log
